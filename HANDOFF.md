@@ -35,3 +35,5 @@ The live web app is registered in escape-10081. The default Standard Firestore d
 Firebase Authentication is initialized. Anonymous and email/password providers are enabled, the Pages domain is authorized, and the organizer account matches the configured UID. The emulator-tested Firestore rules are released to the default database. A guest submitted a live RSVP on Pages; the organizer signed in from a separate browser context, saw the record in Mission Control, and removed the test record. The organizer can request their own password-setting email on the login form.
 
 Start stamp enlarged and opacity raised from the campaign override of 48% to 53%. The final greeting celebrates on entering view and respects reduced motion.
+
+Birthday interlude now waits for gift reveal. Three timed confetti volleys respect reduced motion. Sound defaults on, resumes on interaction when autoplay is blocked and remembers mute. The finale image is the official Tomb Hunter room image from https://finest-escape.de/rooms/tomb-hunter.jpg (Finest Escape).
