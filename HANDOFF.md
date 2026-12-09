@@ -22,3 +22,6 @@ Admin https://bammbammoriginal.github.io/Escape/admin.html
 Firebase https://console.firebase.google.com/project/escape-10081/overview
 
 The ticket uses two punched rows read in opposite directions. The analog clock accepts half past seven. Both puzzles were completed at mobile and desktop widths. The preview uses ?preview=1 and keeps progress separate from the participant view.
+
+## Final review 2026-12-09
+Source review verified first acrostic ERLANGEN BAHNHOF, punched ticket BAMBERG, clock accepts analog 7:30, correct final event details. Added date refresh on return/while open, visible attempt failure status, RSVP WhatsApp fallback, local unsent state, participant guard against admin session, preview reset clears recruitment state. Existing progress keys preserved. No expiry in game. Live URLs could not be independently retrieved by this chat; prior Codex browser tests reported in this file are not a fresh verification. Firebase config still null and UID/rules placeholder: RSVP and admin not production-ready. No fresh browser or emulator test. External media remains optional but unverified. Next: configure Firebase, test real submission/admin/cross-user access, confirm Pages release on mobile/private browser; preserve a static release backup. Do not promise centralized data until tested.
