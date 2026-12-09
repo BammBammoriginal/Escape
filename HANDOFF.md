@@ -30,3 +30,6 @@ Source review verified first acrostic ERLANGEN BAHNHOF, punched ticket BAMBERG, 
 ## Release update
 The live web app is registered in escape-10081. The default Standard Firestore database is in europe-west3 on the free tier. The participant, cross-user denial and organizer read checks passed in the Firestore emulator. Google accepted rule compilation but rejected ruleset creation with HTTP 400. Firebase Authentication still requires initial activation in the Firebase console. After activation enable anonymous and email/password sign-in, provision the organizer, align its UID in both files, deploy the rules and verify a live RSVP. The invitation offers a WhatsApp reply on transmission failure. No billing upgrade was enabled. The start stamp now uses 55% opacity.
 
+
+## Production activation
+Firebase Authentication is initialized. Anonymous and email/password providers are enabled, the Pages domain is authorized, and the organizer account matches the configured UID. The emulator-tested Firestore rules are released to the default database. A guest submitted a live RSVP on Pages; the organizer signed in from a separate browser context, saw the record in Mission Control, and removed the test record. The organizer can request their own password-setting email on the login form.
