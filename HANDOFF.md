@@ -1,0 +1,22 @@
+# Escape / Terra Incognita — handoff (2026-12-09)
+Repository BammBammoriginal/Escape, branch main. Firebase project escape-10081 already created by owner, configuration NOT connected. Use Firebase extension to inspect actual project and finish setup. No paid services.
+
+## Current implementation
+Static HTML/CSS/JS, no build. index.html contains full-screen sequential scenes, optional ambient audio and external music, recruitment, three puzzles, interactive clock and particle finale. admin.html contains authenticated Mission Control, RSVP counts, seat assignment transaction, attempt detail, CSV export and deletion. firebase-connect.js loads pinned SDK 10.14.1; firebase-config.js deliberately null/empty; firestore.rules has UID placeholder. FIREBASE-SETUP.md describes activation. README may be stale. Public Pages deployment not verified. Browser/emulator tests not performed. No live data collection until setup and tests succeed.
+
+## Product requirements
+One shared participant link, no roles; dates Europe/Berlin Dec 9, 12, 15. Event Dec 18 2026 19:30, 90 minutes, Finest Escape Bamberg / Tomb Hunter. Together from Erlangen Bahnhof by train, provisional departure by ~18:00. No promised dinner. First puzzle acrostic ERLANGEN BAHNHOF; second alphabet numbers BAMBERG; third clock 19:30. Preserve approved riddle wording, including Siebenschläfer and “Der Große hängt tiefer als der Kleine.” Finale greeting: “Die beste Expedition ist die, die wir gemeinsam erleben. Freue mich auf euch!” No “Bitte rechtzeitig vor Ort sein”.
+Landing “The Lost Expedition / Eine unbekannte Reise.” Large diagonal red VERTRAULICH stamp over whole scene, mystical fog, sound toggle, full screen single scenes, not stacked cards. Get Started Solutions footer branding (not a registered company). Original supplied logo (person, mountain, orange route, GET STARTED) must be used, remove lower health-service text only; currently repository contains text branding only, image asset still missing. A previous local v5 ZIP was a separate prototype, not authoritative code. Obtain original logo from owner if not available locally. Preserve actual approved assets, avoid redraws. Verify external soundtrack URL/license and Wikimedia credits, preferably local licensed media.
+Recruitment after intro: every invitee valued; six people maximum including organizer; RSVP by Dec 11; recruit others if unavailable. No implication of being a replacement. RSVP accepted/tentative/declined separate from seat confirmation; organizer alone confirms max five guests; no first-come-first-served. No individual statuses exposed to other guests. RSVP optional for play. Optional opt-in attempt logging default off; record only submitted answer/time/correctness, not keystrokes. Local play works without Firebase. Preview simulates locally only. Admin can see names, RSVP, attempts, progress derived from attempts, seats, export/delete. No passwords in repo.
+
+## Next actions (priority)
+1. Inspect actual files and git status. Connect Firebase project with extension; enable anonymous and email/password auth, authorized Pages domain, Firestore EU if not yet created. Set web config and authorized organizer UID; owner enters credentials securely. Never enable billing.
+2. Review and test rules including cross-user access, consent, roster limit, duplicate IDs, preview isolation. Improve current implementation: persistent retry with stable attempt IDs, visible sync failures, prevent admin/participant session collisions, handle declined confirmed seats, self-visible seat status if wanted, safe cascade deletion and consent withdrawal. Avoid promises of tamper-proof client correctness. Test with separate browser sessions.
+3. Check all puzzles (acrostic actually spells correct phrase), dates, mobile clock touch/drag, animation, music and giant stamp. Add original logo when available. Verify actual Pages deployment and all links.
+4. Update docs, commit/push; delete test records, document manual deletion by 2027-01-31. Do not publish production data or family information.
+
+## Links
+Participant https://bammbammoriginal.github.io/Escape/
+Dev https://bammbammoriginal.github.io/Escape/?preview=1
+Admin https://bammbammoriginal.github.io/Escape/admin.html
+Firebase https://console.firebase.google.com/project/escape-10081/overview
