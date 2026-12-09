@@ -140,5 +140,18 @@ fb.append(whatsapp)}finally{profile=p;try{localStorage.setItem(preview?'recruit-
 inner.querySelector('.skip').onclick=next;}
 
 function refreshDay(){if(preview)return;const now=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());if(now!==day){day=now;render()}}document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshDay()});window.addEventListener('pageshow',refreshDay);if(!preview)setInterval(refreshDay,60000);
-if(preview){$('preview').innerHTML='<div class="preview"><strong>Organisator-Vorschau</strong><br><label for="date">Simulierter Tag </label><select id="date">'+dates.map((d,i)=>'<option value="'+d+'">'+labels[i]+'</option>').join('')+'</select> <button id="reset">Reset</button></div>';$('date').onchange=e=>{day=e.target.value;opened=dates.indexOf(day);render()};$('reset').onclick=()=>{solved=[];save();profile=null;try{localStorage.removeItem('recruit-preview');localStorage.removeItem('recruit-skip-preview')}catch{}opened=-1;render()}}if(!preview){const requested=params.get('akte');if(['1','2','3'].includes(requested)){opened=nextChapter(Number(requested)-1);if(Number(requested)>1&&!recruitmentVisited())markRecruitmentVisited()}else if(recruitmentVisited()||solved.length)opened=nextChapter()}render();
+if(preview){$('preview').innerHTML='<div class="preview"><strong>Organisator-Vorschau</strong><br><label for="date">Simulierter Tag </label><select id="date">'+dates.map((d,i)=>'<option value="'+d+'">'+labels[i]+'</option>').join('')+'</select> <button id="reset">Reset</button></div>';function previewChapter(date){
+ day=date;
+ opened=dates.indexOf(date);
+ solved=solved.filter(chapter=>chapter!==opened);
+ save();
+ render();
+ window.scrollTo(0,0);
+}
+$('date').onchange=e=>previewChapter(e.target.value);
+if(params.get('akte')==='3'){
+ $('date').value=dates[2];
+ previewChapter(dates[2]);
+}
+$('reset').onclick=()=>{solved=[];save();profile=null;try{localStorage.removeItem('recruit-preview');localStorage.removeItem('recruit-skip-preview')}catch{}opened=-1;render()}}if(!preview){const requested=params.get('akte');if(['1','2','3'].includes(requested)){opened=nextChapter(Number(requested)-1);if(Number(requested)>1&&!recruitmentVisited())markRecruitmentVisited()}else if(recruitmentVisited()||solved.length)opened=nextChapter()}render();
 </script></body></html>

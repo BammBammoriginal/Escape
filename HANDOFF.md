@@ -37,3 +37,5 @@ Firebase Authentication is initialized. Anonymous and email/password providers a
 Start stamp enlarged and opacity raised from the campaign override of 48% to 53%. The final greeting celebrates on entering view and respects reduced motion.
 
 Birthday interlude now waits for gift reveal. Three timed confetti volleys respect reduced motion. Sound defaults on, resumes on interaction when autoplay is blocked and remembers mute. The finale image is the official Tomb Hunter room image from https://finest-escape.de/rooms/tomb-hunter.jpg (Finest Escape).
+
+Selecting a preview date restarts that chapter even with saved preview progress. Direct clock preview: ?preview=1&akte=3.
